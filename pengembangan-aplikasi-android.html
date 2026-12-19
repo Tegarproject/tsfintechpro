@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous" />
+
+    <!-- Bootstrap Icon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="proyek.css">
+    <link rel="stylesheet" href="android/galeri.css">
+
+    <title>Pengembangan Aplikasi Android | Tegar Setiawan</title>
+  </head>
+  <body class="project">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a href="index.html#hero" class="navbar-brand"><span class="brand-mark" aria-hidden="true"></span>Tegar Setiawan</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Buka atau tutup navigasi"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#hero">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#portfolio" aria-current="location">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#services">Layanan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#contact">Kontak <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <div class="container">
+        <a href="index.html#portfolio" class="back"><i class="bi bi-arrow-left" aria-hidden="true"></i> Kembali ke Portfolio</a>
+        <header class="apps-heading">
+          <div>
+            <span class="development-status">Dalam Pengembangan</span>
+            <h1>Pengembangan <span>Aplikasi Android</span></h1>
+          </div>
+          <a class="btn-primary-custom" href="index.html#contact">Diskusikan proyek <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </header>
+        <div class="apps">
+          <article class="app-showcase" id="tempoharian" aria-labelledby="tempoharian-title">
+            <p class="app-category"><i class="bi bi-calendar-check" aria-hidden="true"></i>Produktivitas &amp; Alat Bantu</p>
+            <h2 id="tempoharian-title">Tempo Harian</h2>
+            <p class="app-overview">Susun jadwal harian dan bandingkan waktu yang Anda luangkan dengan target mingguan.</p>
+            <div class="app-screens">
+              <a class="app-screen" href="android/tempoharian-sambutan.png" aria-label="Perbesar Sambutan di TempoHarian">
+                <img src="android/tempoharian-sambutan.png" width="720" height="1600" alt="Layar sambutan TempoHarian dengan contoh jadwal hari ini.">
+                <span>Sambutan <i class="bi bi-arrows-angle-expand" aria-hidden="true"></i></span>
+              </a>
+              <a class="app-screen" href="android/tempoharian-jadwal.png" aria-label="Perbesar Jadwal di TempoHarian">
+                <img src="android/tempoharian-jadwal.png" width="1080" height="2400" alt="Kalender bulanan TempoHarian dengan ringkasan jadwal dan tombol Tambah aktivitas.">
+                <span>Jadwal <i class="bi bi-arrows-angle-expand" aria-hidden="true"></i></span>
+              </a>
+              <a class="app-screen" href="android/tempoharian-aktivitas.png" aria-label="Perbesar Aktivitas baru di TempoHarian">
+                <img src="android/tempoharian-aktivitas.png" width="1080" height="2400" alt="Formulir aktivitas dengan pilihan tanggal, jam, target, dan alarm.">
+                <span>Aktivitas baru <i class="bi bi-arrows-angle-expand" aria-hidden="true"></i></span>
+              </a>
+            </div>
+            <h3>Sudah dibuat</h3>
+            <ul class="app-features">
+              <li>Kalender untuk mencatat aktivitas satu kali, jadwal mingguan, dan catatan harian.</li>
+              <li>Alarm dengan durasi tunda yang bisa diatur dan panduan mengaktifkan pengingat saat pertama membuka aplikasi.</li>
+              <li>Ringkasan durasi aktivitas dan target mingguan.</li>
+            </ul>
+            <div class="app-plan">
+              <h3>Rencana pengujian</h3>
+              <p>Panduan pengingat sudah diuji di Android 11. Izin alarm khusus di Android 12 ke atas dan izin notifikasi di Android 13 ke atas masih perlu diuji di HP.</p>
+            </div>
+          </article>
+          <article class="app-showcase" id="ruangdana" aria-labelledby="ruangdana-title">
+            <p class="app-category"><i class="bi bi-wallet2" aria-hidden="true"></i>Keuangan</p>
+            <h2 id="ruangdana-title">Ruang Dana</h2>
+            <p class="app-overview">Lihat arus kas, sisa anggaran, dan posisi aset dari transaksi yang Anda catat.</p>
+            <div class="app-screens">
+              <a class="app-screen" href="android/ruangdana-beranda.png" aria-label="Perbesar Beranda di RuangDana">
+                <img src="android/ruangdana-beranda.png" width="720" height="1600" alt="Beranda RuangDana dengan data contoh saldo, arus kas, dan sisa anggaran.">
+                <span>Beranda <i class="bi bi-arrows-angle-expand" aria-hidden="true"></i></span>
+              </a>
+              <a class="app-screen" href="android/ruangdana-histori.png" aria-label="Perbesar Histori bank di RuangDana">
+                <img src="android/ruangdana-histori.png" width="720" height="1600" alt="Riwayat transaksi bank yang dicatat manual dengan filter debit dan kredit.">
+                <span>Histori bank <i class="bi bi-arrows-angle-expand" aria-hidden="true"></i></span>
+              </a>
+              <a class="app-screen" href="android/ruangdana-aset.png" aria-label="Perbesar Aset keuangan di RuangDana">
+                <img src="android/ruangdana-aset.png" width="720" height="1600" alt="Ringkasan kekayaan bersih dan rincian aset dengan data demo.">
+                <span>Aset keuangan <i class="bi bi-arrows-angle-expand" aria-hidden="true"></i></span>
+              </a>
+            </div>
+            <h3>Sudah dibuat</h3>
+            <ul class="app-features">
+              <li>Pencatatan manual untuk pemasukan, pengeluaran, dan transfer antarakun.</li>
+              <li>Riwayat transaksi dengan filter akun, bulan, debit, dan kredit.</li>
+              <li>Anggaran per kategori, target tabungan, dan ringkasan kekayaan bersih.</li>
+            </ul>
+            <div class="app-plan">
+              <h3>Rencana pengembangan</h3>
+              <p>Mode Total Keuangan dan perubahan fitur ekspor masih direncanakan. Alur masuk dengan Google sudah dibuat, tetapi uji masuk di HP belum berhasil.</p>
+            </div>
+          </article>
+        </div>
+        <p class="app-note">Tangkapan layar Tempo Harian berasal dari beberapa tahap pengujian. Ruang Dana menampilkan data demo.</p>
+      </div>
+    </main>
+
+    <dialog class="screen-viewer" aria-labelledby="screen-title">
+      <div class="viewer-bar">
+        <h2 id="screen-title"></h2>
+        <form method="dialog"><button aria-label="Tutup galeri"><i class="bi bi-x-lg" aria-hidden="true"></i></button></form>
+      </div>
+      <a class="original" aria-label="Buka gambar ukuran asli">
+        <img alt="">
+      </a>
+      <div class="viewer-bar">
+        <button type="button" data-step="-1" aria-label="Gambar sebelumnya"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+        <span class="screen-label" aria-live="polite"></span>
+        <button type="button" data-step="1" aria-label="Gambar berikutnya"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+      </div>
+    </dialog>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/tegar-setiawan-155800207/?locale=in_ID" class="social-link" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="https://www.instagram.com/ts.fintechpro?igsh=MWRyOHNsOGs1YW1ydw==" class="social-link" aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="https://www.youtube.com/@tegarsetiawan22" class="social-link" aria-label="YouTube">
+            <i class="bi bi-youtube"></i>
+          </a>
+          <a href="mailto:tegarsetiawan12s@gmail.com" class="social-link" aria-label="Email">
+            <i class="bi bi-envelope"></i>
+          </a>
+        </div>
+        <p>&copy; 2024 Tegar Setiawan. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="javascript.js"></script>
+    <script src="android/galeri.js"></script>
+  </body>
+</html>

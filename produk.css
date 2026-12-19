@@ -1,0 +1,39 @@
+/* Pelengkap gaya halaman produk untuk pratinjau dan kontak pembelian. */
+.roi .actions, .roi figcaption {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+}
+.roi figcaption { justify-content: space-between; }
+.roi .screenshot {
+  display: block;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  cursor: zoom-in;
+}
+.roi .screenshot img { display: block; width: 100%; height: auto; }
+.roi .purchase p { overflow-wrap: anywhere; }
+.roi .purchase .example { flex-shrink: 0; text-align: center; }
+@media (min-width: 901px) {
+  .pan-hint { display: none; }
+}
+.roi a:focus-visible, dialog :focus-visible {
+  outline: 3px solid #67e8f9;
+  outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+  .roi { padding-top: 105px; }
+  .roi .intro, .roi .features { grid-template-columns: minmax(0, 1fr); }
+  .roi h1 { font-size: clamp(2rem, 9vw, 3.5rem); }
+  .roi .purchase .example { width: 100%; padding-inline: .75rem; }
+  dialog a { display: block; overflow: auto; max-height: 60vh; }
+  dialog img { display: block; width: 1080px; max-height: none; }
+}
+
+@media (max-width: 450px) {
+  .roi .actions { font-size: .9rem; gap: .75rem 1rem; }
+  .roi .actions .example { padding-inline: 1rem; }
+}

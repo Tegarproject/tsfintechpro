@@ -22,14 +22,15 @@
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="proyek.css">
 
-    <title>Tegar Setiawan - Finance & Data Analyst</title>
+    <title>Tegar Setiawan</title>
   </head>
-  <body>
+  <body class="home">
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg fixed-top">
       <div class="container">
-        <a href="#" class="navbar-brand">TEGAR SETIAWAN</a>
+        <a href="#hero" class="navbar-brand"><span class="brand-mark" aria-hidden="true"></span>Tegar Setiawan</a>
         <button
           class="navbar-toggler"
           type="button"
@@ -37,7 +38,7 @@
           data-bs-target="#navbarNav"
           aria-controls="navbarNav"
           aria-expanded="false"
-          aria-label="Toggle navigation"
+          aria-label="Buka atau tutup navigasi"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -47,342 +48,263 @@
               <a class="nav-link" href="#hero">Beranda</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#services">Layanan</a>
-            </li>
-            <li class="nav-item">
               <a class="nav-link" href="#portfolio">Portfolio</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#contact">Kontak</a>
+              <a class="nav-link" href="sertifikasi-pencapaian.html">Pencapaian</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Layanan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Kontak <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
             </li>
           </ul>
         </div>
       </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-6 hero-content">
-            <h1 class="hero-title">Finance & Data Analyst Expert</h1>
-            <p class="hero-subtitle">Transformasi Data Menjadi Strategi Bisnis yang Menguntungkan</p>
-            <p class="hero-description">
-              Saya membantu perusahaan mengoptimalkan kinerja keuangan dan mengambil keputusan bisnis berbasis data. 
-              Dengan pengalaman mendalam dalam analisis finansial dan data science, saya memberikan insight yang 
-              actionable untuk pertumbuhan bisnis Anda.
-            </p>
+    <main>
+      <section id="hero" class="hero-section">
+        <div class="container hero-layout">
+          <div class="hero-content">
+            <h1 class="hero-title">Analisis Data <span>&amp; Keuangan</span></h1>
+            <p class="hero-description">Saya menganalisis data dengan Python dan menangani migrasi serta integrasi sistem keuangan di tempat kerja. Saya juga mengembangkan produk sendiri berupa dashboard dan aplikasi analisis keuangan.</p>
             <div class="cta-buttons">
-              <a href="#contact" class="btn-primary-custom">Konsultasi Gratis</a>
-              <a href="#portfolio" class="btn-outline-custom">Lihat Portfolio</a>
+              <a href="#portfolio" class="btn-primary-custom">Lihat Portfolio <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+              <a href="#contact" class="btn-outline-custom">Konsultasi Gratis</a>
             </div>
           </div>
-          <div class="col-lg-6 text-center">
-            <div class="profile-img mx-auto mb-4"><img src="IDT.png" alt="Tegar Setiawan" width="200" class="rounded-circle img-thumbnail"/></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Stats Section -->
-    <section class="py-5">
-      <div class="container">
-        <div class="stats-section p-5">
-          <div class="row">
-            <div class="col-md-3">
-              <div class="stat-card">
-                <div class="stat-number">25+</div>
-                <div class="stat-label">Proyek Selesai</div>
-              </div>
-            </div>
-            <div class="col-md-3">
-              <div class="stat-card">
-                <div class="stat-number">10+</div>
-                <div class="stat-label">Klien Puas</div>
-              </div>
-            </div>
-            <div class="col-md-3">
-              <div class="stat-card">
-                <div class="stat-number">3+</div>
-                <div class="stat-label">Tahun Pengalaman</div>
-              </div>
-            </div>
-            <div class="col-md-3">
-              <div class="stat-card">
-                <div class="stat-number">90%</div>
-                <div class="stat-label">Tingkat Kepuasan</div>
-              </div>
+          <div class="portrait">
+            <svg class="trend" viewBox="0 0 520 300" aria-hidden="true">
+              <defs>
+                <linearGradient id="line">
+                  <stop stop-color="#408bff" stop-opacity="0"/>
+                  <stop offset=".24" stop-color="#408bff"/>
+                  <stop offset=".8" stop-color="#2dd4bf"/>
+                  <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 239 56 183 90 210 206 104 353 174 411 110 441 136 520 42" fill="none" stroke="url(#line)" stroke-width="2"/>
+              <circle cx="56" cy="183" r="4" fill="#408bff"/>
+              <circle cx="441" cy="136" r="4" fill="#2dd4bf"/>
+            </svg>
+            <div class="profile-img">
+              <img src="IDT.png" alt="Tegar Setiawan" width="404" height="404">
             </div>
           </div>
         </div>
-      </div>
-    </section>
+        <dl class="container stats-section">
+          <div><dt>Proyek Selesai</dt><dd>25+</dd></div>
+          <div><dt>Klien Puas</dt><dd>10+</dd></div>
+          <div><dt>Tahun Pengalaman</dt><dd>3+</dd></div>
+          <div><dt>Tingkat Kepuasan</dt><dd>90%</dd></div>
+        </dl>
+      </section>
 
-    <!-- Services Section -->
-    <section id="services" class="section-bg py-5">
-      <div class="container">
-        <h2 class="section-title">Layanan Profesional</h2>
-        <div class="row">
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="service-card">
-              <div class="service-icon">
-                <i class="bi bi-graph-up-arrow"></i>
-              </div>
-              <h3 class="service-title">Analisis Keuangan</h3>
-              <p class="service-description">
-                Evaluasi mendalam terhadap laporan keuangan, rasio profitabilitas, likuiditas, dan solvabilitas 
-                untuk mengidentifikasi peluang peningkatan performa bisnis.
-              </p>
+      <section id="portfolio">
+        <div class="container">
+          <div class="portfolio-heading">
+            <h2 class="section-title">Portfolio &amp; Hasil Kerja</h2>
+            <div class="filters" role="group" aria-label="Filter portfolio" hidden>
+              <button type="button" data-filter="all" aria-pressed="true">Semua</button>
+              <button type="button" data-filter="app" aria-pressed="false">Aplikasi</button>
+              <button type="button" data-filter="project" aria-pressed="false">Proyek</button>
+              <button type="button" data-filter="education" aria-pressed="false">Edukasi</button>
             </div>
           </div>
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="service-card">
-              <div class="service-icon">
-                <i class="bi bi-bar-chart"></i>
-              </div>
-              <h3 class="service-title">Business Intelligence</h3>
-              <p class="service-description">
-                Transformasi data bisnis menjadi dashboard interaktif dan laporan visual yang memudahkan 
-                pengambilan keputusan strategis berbasis data real-time.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="service-card">
-              <div class="service-icon">
-                <i class="bi bi-calculator"></i>
-              </div>
-              <h3 class="service-title">Budgeting & Forecasting</h3>
-              <p class="service-description">
-                Penyusunan anggaran strategis dan proyeksi keuangan jangka pendek hingga panjang untuk 
-                perencanaan bisnis yang lebih akurat dan terukur.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="service-card">
-              <div class="service-icon">
-                <i class="bi bi-shield-check"></i>
-              </div>
-              <h3 class="service-title">Risk Assessment</h3>
-              <p class="service-description">
-                Identifikasi, evaluasi, dan mitigasi risiko keuangan serta operasional untuk melindungi 
-                aset perusahaan dan memastikan kontinuitas bisnis.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="service-card">
-              <div class="service-icon">
-                <i class="bi bi-gear"></i>
-              </div>
-              <h3 class="service-title">Process Optimization</h3>
-              <p class="service-description">
-                Analisis dan optimasi proses bisnis menggunakan data untuk meningkatkan efisiensi 
-                operasional dan mengurangi biaya operasional.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="service-card">
-              <div class="service-icon">
-                <i class="bi bi-lightbulb"></i>
-              </div>
-              <h3 class="service-title">Strategic Consulting</h3>
-              <p class="service-description">
-                Konsultasi strategis berdasarkan analisis mendalam untuk pengembangan strategi bisnis, 
-                ekspansi pasar, dan peningkatan competitive advantage.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="py-5">
-      <div class="container">
-        <h2 class="section-title">Portfolio & Hasil Kerja</h2>
-        <div class="row">
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="portfolio-card">
-              <div class="portfolio-img">
-                <i class="bi bi-graph-up"></i>
+          <div class="card-grid">
+            <article class="portfolio-card" data-category="app">
+              <div class="portfolio-img dashboard">
+                <img src="ts-finance-dashboard-e-commerce/dashboard.png" alt="">
               </div>
               <div class="portfolio-content">
-                <h3 class="portfolio-title">Financial Dashboard E-Commerce</h3>
-                <p class="portfolio-description">
-                  Dashboard analisis keuangan real-time untuk perusahaan e-commerce dengan peningkatan 
-                  profit margin 15% melalui optimasi biaya operasional.
-                </p>
-                <a onclick="window.location.href='../analis_ecommerce/dashboard.html'" class="portfolio-link">Lihat Detail →</a>
+                <h3 class="portfolio-title">Finance Dashboard E-Commerce</h3>
+                <p class="portfolio-description">Bandingkan laba dan margin tiap toko dari data penjualan, retur, dan biaya operasional.</p>
+                <a href="ts-finance-dashboard-e-commerce/index.html" class="portfolio-link">Lihat Aplikasi<span class="visually-hidden"> Finance Dashboard E-Commerce</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
               </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="portfolio-card">
-              <div class="portfolio-img">
-                <i class="bi bi-pie-chart"></i>
+            </article>
+            <article class="portfolio-card" data-category="app">
+              <div class="portfolio-img roi-preview">
+                <img src="analisis-roi/bandingkan.png" alt="">
               </div>
               <div class="portfolio-content">
-                <h3 class="portfolio-title">Analisis ROI Campaign Marketing</h3>
-                <p class="portfolio-description">
-                  Analisis mendalam ROI campaign digital marketing yang menghasilkan peningkatan 
-                  conversion rate 25% dan efisiensi budget 30%.
-                </p>
-                <a href="#" class="portfolio-link">Lihat Detail →</a>
+                <h3 class="portfolio-title">Analisis ROI Kampanye</h3>
+                <p class="portfolio-description">Hitung laba, ROI, dan ROAS, lalu bandingkan hasil kampanye di aplikasi desktop Windows.</p>
+                <a href="analisis-roi/index.html" class="portfolio-link" id="roi-link">Lihat Aplikasi<span class="visually-hidden"> Analisis ROI Kampanye</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
               </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="portfolio-card">
-              <div class="portfolio-img">
-                <i class="bi bi-cash-stack"></i>
+            </article>
+            <article class="portfolio-card" data-category="app">
+              <div class="portfolio-img cashflow">
+                <img src="ts-cashflow-optimization/ringkasan.png" alt="">
               </div>
               <div class="portfolio-content">
-                <h3 class="portfolio-title">Cash Flow Optimization</h3>
-                <p class="portfolio-description">
-                  Optimasi arus kas untuk startup fintech yang berhasil meningkatkan likuiditas 
-                  dan mengurangi risiko finansial sebesar 40%.
-                </p>
-                <a href="#" class="portfolio-link">Lihat Detail →</a>
+                <h3 class="portfolio-title">Cashflow Optimization</h3>
+                <p class="portfolio-description">Proyeksikan arus kas selama 13 minggu dan lihat dampak keterlambatan pembayaran terhadap saldo kas.</p>
+                <a href="ts-cashflow-optimization/index.html" class="portfolio-link">Lihat Aplikasi<span class="visually-hidden"> Cashflow Optimization</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
               </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="portfolio-card">
-              <div class="portfolio-img">
-                <i class="bi bi-building"></i>
+            </article>
+            <article class="portfolio-card" data-category="project">
+              <div class="portfolio-img business">
+                <i class="bi bi-diagram-3" aria-hidden="true"></i>
               </div>
               <div class="portfolio-content">
-                <h3 class="portfolio-title">Business Intelligence UMKM</h3>
-                <p class="portfolio-description">
-                  Implementasi sistem BI untuk jaringan UMKM yang meningkatkan visibility bisnis 
-                  dan mendukung ekspansi ke 5 kota baru.
-                </p>
-                <a href="#" class="portfolio-link">Lihat Detail →</a>
+                <h3 class="portfolio-title">Migrasi &amp; Integrasi Sistem Keuangan</h3>
+                <p class="portfolio-description">Merapikan data keuangan, menangani migrasi sistem, dan menghubungkan sistem bisnis dengan omnichannel, marketplace, serta CRM.</p>
+                <a href="migrasi-integrasi-sistem-keuangan.html" class="portfolio-link">Lihat Detail<span class="visually-hidden"> Migrasi &amp; Integrasi Sistem Keuangan</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
               </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="portfolio-card">
-              <div class="portfolio-img">
-                <i class="bi bi-trophy"></i>
+            </article>
+            <article class="portfolio-card" data-category="project">
+              <div class="portfolio-img android">
+                <i class="bi bi-phone" aria-hidden="true"></i>
               </div>
               <div class="portfolio-content">
-                <h3 class="portfolio-title">Finalist Startup Competition</h3>
-                <p class="portfolio-description">
-                  Proyek analisis data untuk startup yang mencapai posisi finalist dalam kompetisi 
-                  nasional dengan konsep digitalisasi UMKM.
-                </p>
-                <a href="https://www.instagram.com/fly.nusantara/" class="portfolio-link">Lihat Detail →</a>
+                <h3 class="portfolio-title">Pengembangan Aplikasi Android</h3>
+                <p class="portfolio-description">Pengembangan aplikasi Android untuk produktivitas, alat bantu, dan keuangan.</p>
+                <span class="development-status">Dalam Pengembangan</span>
+                <a href="pengembangan-aplikasi-android.html" class="portfolio-link">Lihat Detail<span class="visually-hidden"> Pengembangan Aplikasi Android</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
               </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="portfolio-card">
-              <div class="portfolio-img">
-                <i class="bi bi-youtube"></i>
+            </article>
+            <article class="portfolio-card" data-category="project">
+              <div class="portfolio-img python">
+                <i class="bi bi-code-slash" aria-hidden="true"></i>
+              </div>
+              <div class="portfolio-content">
+                <h3 class="portfolio-title">Analisis Data dengan Python</h3>
+                <p class="portfolio-description">Mengolah komentar YouTube, menelusuri publikasi ilmiah melalui Google Scholar, dan membandingkan perubahan harga beli dan jual.</p>
+                <a href="analisis-data-python.html" class="portfolio-link">Lihat Proyek<span class="visually-hidden"> Analisis Data dengan Python</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+            <article class="portfolio-card" data-category="education">
+              <div class="portfolio-img video">
+                <i class="bi bi-youtube" aria-hidden="true"></i>
               </div>
               <div class="portfolio-content">
                 <h3 class="portfolio-title">Edukasi Finansial</h3>
-                <p class="portfolio-description">
-                  Channel YouTube edukasi financial literacy dan analisis data dengan 1000+ subscribers 
-                  yang membantu UMKM memahami manajemen keuangan.
-                </p>
-                <a href="https://www.youtube.com/@tegarsetiawan22" class="portfolio-link">Lihat Channel →</a>
+                <p class="portfolio-description">Channel YouTube edukasi financial literacy dan analisis data dengan 1000+ subscribers yang membantu UMKM memahami manajemen keuangan.</p>
+                <a href="https://www.youtube.com/@tegarsetiawan22" class="portfolio-link">Lihat Channel<span class="visually-hidden"> Edukasi Finansial</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
               </div>
-            </div>
+            </article>
+          </div>
+          <div id="achievements" class="text-center pt-4 mt-4">
+            <a class="btn-outline-custom" href="sertifikasi-pencapaian.html"><i class="bi bi-trophy" aria-hidden="true"></i> Lihat Sertifikasi &amp; Pencapaian <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section py-5">
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-lg-8">
-            <h2 class="section-title text-white">Mari Diskusikan Proyek Anda</h2>
-            <p class="text-center text-white-50 mb-5">
-              Siap membantu mengoptimalkan kinerja finansial dan mengubah data menjadi strategi bisnis yang menguntungkan? 
-              Hubungi saya untuk konsultasi gratis!
-            </p>
-            
-            <div class="contact-form">
-              <div class="alert alert-primary alert-dismissible fade show d-none my-alert" role="alert">
-                <strong>Terima Kasih!</strong> Pesan Anda sudah saya terima. Akan segera saya balas dalam 24 jam.
-                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      <section id="services">
+        <div class="container">
+          <h2 class="section-title">Layanan Profesional</h2>
+          <div class="card-grid">
+            <article class="service-card">
+              <i class="bi bi-code-slash" aria-hidden="true"></i>
+              <h3>Analisis &amp; Pengolahan Data dengan Python</h3>
+              <p>Saya membersihkan data, mengelompokkan tema dalam teks, dan menyajikan hasil dalam tabel atau grafik.</p>
+              <a class="service-link" href="#contact">Diskusikan Kebutuhan <i class="bi bi-arrow-down-right" aria-hidden="true"></i></a>
+            </article>
+            <article class="service-card">
+              <i class="bi bi-table" aria-hidden="true"></i>
+              <h3>Perapihan Data Keuangan</h3>
+              <p>Saya menelusuri data ganda dan menyelaraskan format transaksi agar catatan keuangan bisa dibandingkan.</p>
+              <a class="service-link" href="#contact">Diskusikan Kebutuhan <i class="bi bi-arrow-down-right" aria-hidden="true"></i></a>
+            </article>
+            <article class="service-card">
+              <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+              <h3>Migrasi Sistem Keuangan</h3>
+              <p>Saya memetakan data dari sistem lama ke sistem baru dan membantu memeriksa hasil pemindahan.</p>
+              <a class="service-link" href="#contact">Diskusikan Kebutuhan <i class="bi bi-arrow-down-right" aria-hidden="true"></i></a>
+            </article>
+            <article class="service-card">
+              <i class="bi bi-diagram-3" aria-hidden="true"></i>
+              <h3>Integrasi Omnichannel, Marketplace &amp; CRM</h3>
+              <p>Saya menghubungkan kanal penjualan dengan sistem bisnis dan membantu mengelola data pelanggan di CRM.</p>
+              <a class="service-link" href="#contact">Diskusikan Kebutuhan <i class="bi bi-arrow-down-right" aria-hidden="true"></i></a>
+            </article>
+            <article class="service-card">
+              <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
+              <h3>Dashboard &amp; Aplikasi Analisis Keuangan</h3>
+              <p>Saya mengembangkan dashboard dan aplikasi untuk memantau arus kas, penjualan, dan hasil kampanye.</p>
+              <a class="service-link" href="#contact">Diskusikan Kebutuhan <i class="bi bi-arrow-down-right" aria-hidden="true"></i></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <h2 class="section-title text-center">Mari Diskusikan Proyek Anda</h2>
+              <p class="text-center">Ceritakan kebutuhan bisnis Anda untuk memulai konsultasi gratis.</p>
+              <div class="contact-form">
+                <form name="tsfintech-contact-form">
+                  <div class="row">
+                    <div class="col-md-6">
+                      <div class="mb-3">
+                        <label for="name" class="form-label">Nama Lengkap</label>
+                        <input type="text" class="form-control" id="name" name="nama" placeholder="Masukkan nama lengkap" required>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="nama@email.com" required>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="company" class="form-label">Perusahaan</label>
+                    <input type="text" class="form-control" id="company" name="perusahaan" placeholder="Nama perusahaan (opsional)">
+                  </div>
+                  <div class="mb-3">
+                    <label for="service" class="form-label">Layanan yang Dibutuhkan</label>
+                    <div class="service-picker">
+                      <select class="form-control" id="service" name="layanan" required>
+                        <option value="">Pilih layanan...</option>
+                        <option>Analisis &amp; Pengolahan Data dengan Python</option>
+                        <option>Perapihan Data Keuangan</option>
+                        <option>Migrasi Sistem Keuangan</option>
+                        <option>Integrasi Omnichannel, Marketplace &amp; CRM</option>
+                        <option>Dashboard &amp; Aplikasi Analisis Keuangan</option>
+                        <option>Lainnya / Belum yakin</option>
+                      </select>
+                      <span id="selected-service" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="message" class="form-label">Pesan</label>
+                    <textarea class="form-control" id="message" rows="4" name="pesan"
+                             placeholder="Ceritakan tantangan bisnis Anda dan bagaimana saya bisa membantu..." required></textarea>
+                  </div>
+                  <div class="text-center">
+                    <button type="submit" class="btn-primary-custom btn-kirim">
+                      <i class="bi bi-send me-2"></i>Kirim Pesan
+                    </button>
+                    <p class="form-status" role="status"></p>
+                  </div>
+                </form>
               </div>
-              
-              <form name='tsfintech-contact-form'>
-                <div class="row">
-                  <div class="col-md-6">
-                    <div class="mb-3">
-                      <label for="name" class="form-label">Nama Lengkap</label>
-                      <input type="text" class="form-control" id="name" name="nama" placeholder="Masukkan nama lengkap" required>
-                    </div>
-                  </div>
-                  <div class="col-md-6">
-                    <div class="mb-3">
-                      <label for="email" class="form-label">Email</label>
-                      <input type="email" class="form-control" id="email" name="email" placeholder="nama@email.com" required>
-                    </div>
-                  </div>
-                </div>
-                <div class="mb-3">
-                  <label for="company" class="form-label">Perusahaan</label>
-                  <input type="text" class="form-control" id="company" name="perusahaan" placeholder="Nama perusahaan (opsional)">
-                </div>
-                <div class="mb-3">
-                  <label for="service" class="form-label">Layanan yang Dibutuhkan</label>
-                  <select class="form-control" id="service" name="layanan" required>
-                    <option value="">Pilih layanan...</option>
-                    <option value="analisis-keuangan">Analisis Keuangan</option>
-                    <option value="business-intelligence">Business Intelligence</option>
-                    <option value="budgeting-forecasting">Budgeting & Forecasting</option>
-                    <option value="risk-assessment">Risk Assessment</option>
-                    <option value="process-optimization">Process Optimization</option>
-                    <option value="strategic-consulting">Strategic Consulting</option>
-                    <option value="lainnya">Lainnya</option>
-                  </select>
-                </div>
-                <div class="mb-3">
-                  <label for="message" class="form-label">Pesan</label>
-                  <textarea class="form-control" id="message" rows="4" name="pesan" 
-                           placeholder="Ceritakan tantangan bisnis Anda dan bagaimana saya bisa membantu..." required></textarea>
-                </div>
-                <div class="text-center">
-                  <button type="submit" class="btn-primary-custom btn-kirim">
-                    <i class="bi bi-send me-2"></i>Kirim Pesan
-                  </button>
-                  
-                  <button class="btn-primary-custom btn-loading d-none" type="button" disabled>
-                    <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
-                    Loading...
-                  </button>
-                </div>
-              </form>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
       <div class="container">
         <div class="social-links">
-          <a href="https://www.linkedin.com/in/tegar-setiawan-155800207/?locale=in_ID" class="social-link">
+          <a href="https://www.linkedin.com/in/tegar-setiawan-155800207/?locale=in_ID" class="social-link" aria-label="LinkedIn">
             <i class="bi bi-linkedin"></i>
           </a>
-          <a href="https://www.instagram.com/ts.fintechpro?igsh=MWRyOHNsOGs1YW1ydw==" class="social-link">
+          <a href="https://www.instagram.com/ts.fintechpro?igsh=MWRyOHNsOGs1YW1ydw==" class="social-link" aria-label="Instagram">
             <i class="bi bi-instagram"></i>
           </a>
-          <a href="https://www.youtube.com/@tegarsetiawan22" class="social-link">
+          <a href="https://www.youtube.com/@tegarsetiawan22" class="social-link" aria-label="YouTube">
             <i class="bi bi-youtube"></i>
           </a>
-          <a href="mailto:tegarsetiawan12s@gmail.com" class="social-link">
+          <a href="mailto:tegarsetiawan12s@gmail.com" class="social-link" aria-label="Email">
             <i class="bi bi-envelope"></i>
           </a>
         </div>
@@ -398,19 +320,5 @@
 
     <!-- Custom JavaScript -->
     <script src="javascript.js"></script>
-
-    <!-- Give your form a name  -->
-    <script>
-      const scriptURL = 'https://script.google.com/macros/s/AKfycby8jdcM64XhDWmKYb3SytiDIfEkaeXKvGh1h1m9oSeUZbdA5mvd2H1dovx_KrEs5EpO/exec';
-      const form = document.forms['tsfintech-contact-form'];
-
-      form.addEventListener('submit', e => {
-        e.preventDefault();
-        fetch(scriptURL, { method: 'POST', body: new FormData(form) })
-          .then(response => console.log('Success!', response))
-          .catch(error => console.error('Error!', error.message))
-      });
-    </script>
-
   </body>
 </html>
